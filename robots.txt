@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /download.html
+Disallow: /t/
+
+Sitemap: https://rustomizator.com/sitemap.xml

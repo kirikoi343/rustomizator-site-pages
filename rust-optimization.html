@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <script src="geo.js"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Как повысить FPS в Rust и найти причину фризов</title>
+  <meta name="description" content="Проверьте FPS, 1% low и время кадра в Rust. Узнайте, как отличить нехватку ресурсов ПК от проблем сети и подобрать настройки графики и Windows.">
+  <link rel="canonical" href="https://rustomizator.com/rust-optimization.html">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#06080D">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Rustomizator">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:url" content="https://rustomizator.com/rust-optimization.html">
+  <meta property="og:title" content="Как повысить FPS в Rust и найти причину фризов">
+  <meta property="og:description" content="Сравните замеры до и после, разберитесь в причинах просадок и подберите настройки для своего ПК.">
+  <meta property="og:image" content="https://rustomizator.com/assets/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon.ico">
+  <link rel="stylesheet" href="styles.css?v=v7-motion">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "Как повысить FPS в Rust и найти причину фризов",
+      "description": "Замеры FPS и времени кадра, диагностика фризов и подбор настроек Rust и Windows.",
+      "mainEntityOfPage": "https://rustomizator.com/rust-optimization.html",
+      "inLanguage": "ru",
+      "author": { "@type": "Organization", "name": "Rustomizator", "url": "https://rustomizator.com/" }
+    }
+  </script>
+</head>
+<body>
+  <main class="legal" id="main">
+    <article class="legal-card glass">
+      <a class="back" href="./">← Rustomizator</a>
+      <h1>Как повысить FPS в Rust и найти причину фризов</h1>
+      <p>Rust может подвисать даже при высоком среднем FPS. Начните с короткого замера и меняйте по одной группе настроек. Так проще увидеть, что улучшило плавность именно на вашем ПК.</p>
+
+      <h2>Как сравнить FPS и время кадра до и после</h2>
+      <ol>
+        <li>Замерьте FPS в течение минуты на одном сервере и по одному маршруту. Начинайте замеры после полной загрузки мира, чтобы подгрузка карты не исказила результат.</li>
+        <li>Смотрите средний FPS, показатель 1% low и график времени кадра (frametime). 1% low помогает заметить просадки, которые скрывает среднее значение. Одиночные высокие пики времени кадра видны как рывки.</li>
+        <li>Измените одну группу настроек, повторите тот же маршрут и сравните несколько прогонов. Оставляйте настройки, которые дают повторяемый результат.</li>
+      </ol>
+
+      <h2>С чего начать настройку графики Rust</h2>
+      <p>Если видеокарта держится у предела загрузки, попробуйте уменьшить разрешение или нагрузку от теней. Если рывки появляются при быстром повороте камеры и видеопамять почти заполнена, проверьте, помогают ли текстуры на одну ступень ниже. Когда снижение разрешения почти не меняет FPS, проверьте нагрузку на ядра процессора, фоновые задачи и работу игры на том же сервере.</p>
+
+      <h2>Как отличить фризы на ПК от задержек сети</h2>
+      <p>Сопоставьте время рывка с графиком времени кадра, пингом и потерей пакетов. Если картинка остаётся плавной, а персонажи скачут и действия происходят с задержкой, сначала проверьте сеть и игровой сервер. Если на том же участке резко растёт время кадра, проверьте загрузку процессора и видеокарты, память, диск и фоновые процессы.</p>
+
+      <h2>Что можно проверить в Растомизаторе</h2>
+      <p>В Rustomizator для Windows 10 и 11 есть графические пресеты Rust и «Детектор лагов». Детектор показывает FPS, 1% и 0,1% low, отмечает фризы и, когда данных хватает, подсказывает вероятную причину. Перед применением оптимизации программа сохраняет исходные настройки, чтобы их можно было восстановить.</p>
+      <a class="btn btn-primary" href="./#modules">Возможности программы</a>
+    </article>
+  </main>
+</body>
+</html>
